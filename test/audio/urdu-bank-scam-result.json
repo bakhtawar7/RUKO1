@@ -1,0 +1,106 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "ttsModel": "gemini-3.8-flash-tts",
+  "voice": "Kore",
+  "script": "السلام علیکم، کیا میں مسٹر احمد سے بات کر رہا ہوں؟\n\nجی، میں بینک کے سیکیورٹی ڈیپارٹمنٹ سے بات کر رہا ہوں۔ آپ کا اکاؤنٹ عارضی طور پر بلاک ہونے والا ہے کیونکہ آپ کی طرف سے ایک مشکوک ٹرانزیکشن کی کوشش کی گئی ہے۔\n\nآپ کو پریشان ہونے کی ضرورت نہیں، میں ابھی آپ کا اکاؤنٹ بحال کر سکتا ہوں۔\n\nبس آپ کے موبائل پر ایک OTP کوڈ آئے گا، وہ مجھے بتا دیں تاکہ ہم آپ کا اکاؤنٹ ویریفائی کر سکیں۔\n\nجلدی کریں، کیونکہ اگر آپ نے اگلے دو منٹ میں ویریفیکیشن مکمل نہ کی تو آپ کا اکاؤنٹ مستقل طور پر بلاک ہو سکتا ہے۔\n\nجی، نہیں، آپ کو بینک جانے کی ضرورت نہیں۔ میں فون پر ہی سب کچھ کروا دوں گا۔ بس اپنا OTP بتا دیں۔",
+  "chunks": [
+    {
+      "chunk": 1,
+      "ms": 4149,
+      "status": 200,
+      "data": {
+        "ok": true,
+        "source": "gemini-audio",
+        "result": {
+          "transcript_snippet": "Salam, kya main Mr. Ahmad se baat kar raha hoon? Main bank ke security department se baat kar raha hoon.",
+          "risk": "medium",
+          "scam_type": "spoofed_uan",
+          "tactics": [
+            "fake_authority"
+          ],
+          "red_flags": [
+            "Incoming call from a UAN helpline number",
+            "Matches a known scam pattern"
+          ],
+          "advice_urdu": "یو اے این نمبر سے کال آئی ہے، احتیاط کریں۔",
+          "advice_english": "Call is from a UAN number, be careful.",
+          "alert_guardian": false,
+          "confidence": 0.85
+        }
+      }
+    },
+    {
+      "chunk": 2,
+      "ms": 4595,
+      "status": 200,
+      "data": {
+        "ok": true,
+        "source": "gemini-audio",
+        "result": {
+          "transcript_snippet": "Aap ka account aarzi tor par block honay wala hai kyunke aap ki taraf se ek mashkook transaction ki koshish ki gayi hai.",
+          "risk": "high",
+          "scam_type": "spoofed_uan",
+          "tactics": [
+            "urgency",
+            "fake_authority",
+            "fear"
+          ],
+          "red_flags": [
+            "Calls from UAN helplines are spoofed",
+            "Threatens account blockage to create panic"
+          ],
+          "advice_urdu": "فوری طور پر فون کال کاٹ دیں اور بینک سے رابطہ کریں۔",
+          "advice_english": "Hang up the phone immediately and contact your bank directly.",
+          "alert_guardian": true,
+          "confidence": 0.95
+        }
+      }
+    },
+    {
+      "chunk": 3,
+      "ms": 6015,
+      "status": 502,
+      "data": {
+        "ok": false,
+        "error": "Gemini timed out after 6000 ms"
+      }
+    },
+    {
+      "chunk": 4,
+      "ms": 4781,
+      "status": 200,
+      "data": {
+        "ok": true,
+        "source": "gemini-audio",
+        "result": {
+          "transcript_snippet": "Jaldi karein kyunke aglay do minute mein verification mukammal na ki toh account band ho jaye ga.",
+          "risk": "high",
+          "scam_type": "fake_bank_wallet",
+          "tactics": [
+            "urgency",
+            "fake_authority",
+            "fear"
+          ],
+          "red_flags": [
+            "Threatens permanent account block to create fear and urgency",
+            "Caller uses spoofed bank helpline number",
+            "Matches a known scam pattern"
+          ],
+          "advice_urdu": "فوراً کال کاٹ دیں اور بینک کو خود کال کریں۔",
+          "advice_english": "Disconnect the call immediately and call your bank directly.",
+          "alert_guardian": true,
+          "confidence": 0.95
+        }
+      }
+    },
+    {
+      "chunk": 5,
+      "ms": 6015,
+      "status": 502,
+      "data": {
+        "ok": false,
+        "error": "Gemini timed out after 6000 ms"
+      }
+    }
+  ]
+}

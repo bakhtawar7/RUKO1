@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Ruko — Scam-call guardian for Pakistani families</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2322c55e'/%3E%3Ctext x='32' y='44' font-size='36' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23071018'%3ER%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body data-risk="idle">
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">R</span>
+        <div>
+          <div class="brand-name">Ruko <span class="brand-ur" lang="ur">روکو</span></div>
+          <div class="brand-sub">Scam-call guardian for Pakistani families</div>
+        </div>
+      </div>
+      <div class="top-actions">
+        <span id="chip-gemini" class="chip chip-muted" title="Checking…">Checking…</span>
+        <button id="btn-helplines" class="icon-btn" type="button">☎ Helplines</button>
+        <button id="btn-voice" class="icon-btn" type="button">🔊 Voice</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ================= HOME ================= -->
+      <section id="screen-home" class="screen">
+        <div class="hero">
+          <p class="eyebrow">Gemini-powered · Urdu + Roman Urdu · Pakistan</p>
+          <h1>Is that call really <span>your bank?</span></h1>
+          <p class="hero-sub">Ruko listens to a suspicious call, tells you in Urdu what to do right now, alerts your family, and prepares the complaint.</p>
+          <button id="btn-start-mic" class="btn btn-primary btn-xl" type="button">🎙 Start protection</button>
+          <p id="mic-note" class="note">Put the call on speakerphone. Audio is sent to Gemini in 5-second chunks and is not saved.</p>
+        </div>
+
+        <div class="section-head">
+          <h2>No mic? Play a scripted demo call</h2>
+          <span class="badge">Scripted demo</span>
+        </div>
+        <div id="demo-grid" class="demo-grid"></div>
+
+        <div class="features">
+          <div class="feature"><b>Live risk</b><span>Green → amber → red as the call unfolds</span></div>
+          <div class="feature"><b>Urdu advice</b><span>Big on-screen instruction, spoken aloud</span></div>
+          <div class="feature"><b>Family alert</b><span>One tap opens WhatsApp, prefilled</span></div>
+          <div class="feature"><b>Evidence pack</b><span>Transcript + drafted complaint to copy</span></div>
+        </div>
+
+        <p class="privacy-note">Ruko gives guidance, not legal or financial advice. AI output is a warning to the user and never an automatic action. In this prototype audio goes to Gemini in the cloud. Call 1122 or the police if in danger.</p>
+      </section>
+
+      <!-- ================= CALL ================= -->
+      <section id="screen-call" class="screen hidden">
+        <div class="call-bar">
+          <button id="btn-end-call" class="btn btn-ghost" type="button">← End call</button>
+          <div class="call-meta">
+            <div id="call-caller" class="call-caller"></div>
+            <div class="call-timer-row">
+              <span id="call-timer">00:00</span>
+              <span class="dot-sep">·</span>
+              <span id="call-source">—</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="state-card" class="state-card risk-low">
+          <div class="state-top">
+            <div id="listening-row" class="listening-row">
+              <span class="pulse-dot"></span>
+              <span id="state-kicker">Ruko is listening…</span>
+            </div>
+            <div id="risk-pill" class="risk-pill pill-low">Low risk</div>
+          </div>
+
+          <div id="advice-wrap" class="advice-wrap hidden">
+            <div id="advice-urdu" class="advice-urdu" lang="ur" dir="rtl"></div>
+            <div id="advice-english" class="advice-english"></div>
+          </div>
+          <div id="low-note" class="low-note">No scam signals yet. Keep the call on speaker.</div>
+
+          <div id="tactics-row" class="chips hidden"></div>
+          <ul id="red-flags" class="red-flags hidden"></ul>
+
+          <div class="state-foot">
+            <span id="call-type" class="call-type"></span>
+            <span id="confidence" class="confidence"></span>
+          </div>
+        </div>
+
+        <div id="alert-banner" class="alert-banner hidden">⚠️ Ruko recommends alerting your family now.</div>
+
+        <div class="call-actions">
+          <button id="btn-tell-family" class="btn btn-wa" type="button">📲 Tell my family</button>
+          <button id="btn-call-back" class="btn btn-light" type="button">☎ Call back safely</button>
+        </div>
+        <button id="btn-after" class="btn btn-outline btn-block" type="button">I've ended the call — what next? →</button>
+
+        <div class="transcript-panel">
+          <div class="transcript-head">
+            <span>What Ruko heard</span>
+            <span id="transcript-count" class="muted"></span>
+          </div>
+          <div id="transcript-list" class="transcript-list">
+            <div class="transcript-empty">Waiting for speech…</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= AFTER ================= -->
+      <section id="screen-after" class="screen hidden">
+        <div class="after-head">
+          <p class="eyebrow">After the call</p>
+          <h1>Did you share anything?</h1>
+          <div id="after-summary" class="after-summary"></div>
+        </div>
+
+        <div id="share-options" class="share-grid">
+          <button class="share-btn" data-share="nothing" type="button"><b>Nothing</b><span>I did not share anything</span></button>
+          <button class="share-btn" data-share="otp" type="button"><b>OTP or PIN</b><span>A code or PIN was shared</span></button>
+          <button class="share-btn" data-share="money" type="button"><b>Money sent</b><span>I transferred money</span></button>
+          <button class="share-btn" data-share="cnic" type="button"><b>CNIC or details</b><span>Personal details were shared</span></button>
+        </div>
+
+        <div id="checklist-card" class="checklist-card hidden">
+          <h3 id="checklist-title"></h3>
+          <ul id="after-checklist"></ul>
+        </div>
+
+        <div class="evidence-row">
+          <button id="btn-evidence" class="btn btn-primary" type="button">📄 Create evidence pack</button>
+        </div>
+
+        <div id="evidence-card" class="evidence-card hidden">
+          <div class="evidence-head">
+            <b>Evidence pack</b>
+            <span id="evidence-source" class="badge"></span>
+          </div>
+          <pre id="evidence-box" class="evidence-box"></pre>
+          <div class="evidence-actions">
+            <button id="btn-copy-evidence" class="btn btn-light" type="button">Copy</button>
+            <a id="btn-share-evidence" class="btn btn-wa" target="_blank" rel="noopener" href="#">Share on WhatsApp</a>
+          </div>
+        </div>
+
+        <button id="btn-new-call" class="btn btn-outline btn-block" type="button">↺ Start a new call</button>
+      </section>
+    </main>
+
+    <footer class="footer">Prototype · sessions are in-memory only · guidance, not legal or financial advice</footer>
+  </div>
+
+  <!-- ================= SHEETS ================= -->
+  <div id="overlay" class="overlay hidden"></div>
+
+  <div id="sheet-guardian" class="sheet hidden" role="dialog" aria-label="Tell my family">
+    <div class="sheet-panel">
+      <div class="sheet-head">
+        <h3>📲 Tell my family</h3>
+        <button class="sheet-close" data-close type="button" aria-label="Close">✕</button>
+      </div>
+      <p class="note">This message is ready to send on WhatsApp. It includes the scam type, time, caller number and what was heard.</p>
+      <pre id="guardian-message" class="message-box"></pre>
+      <label class="field-label" for="guardian-number">Family WhatsApp number (optional — leave empty to pick a chat in WhatsApp)</label>
+      <input id="guardian-number" class="field-input" type="tel" inputmode="tel" placeholder="e.g. 0300 1234567" autocomplete="off" />
+      <div class="sheet-actions">
+        <button id="btn-guardian-copy" class="btn btn-light" type="button">Copy message</button>
+        <a id="btn-guardian-wa" class="btn btn-wa" target="_blank" rel="noopener" href="#">Open WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="sheet-helplines" class="sheet hidden" role="dialog" aria-label="Official helplines">
+    <div class="sheet-panel">
+      <div class="sheet-head">
+        <h3>☎ Call back safely</h3>
+        <button class="sheet-close" data-close type="button" aria-label="Close">✕</button>
+      </div>
+      <p class="note">Never call back the number that called you. Use these verified helplines — or the number printed on your card / official app.</p>
+      <div id="helplines-list" class="helplines-list"></div>
+      <p class="note small">Prototype list — re-verify each number and URL before the demo.</p>
+    </div>
+  </div>
+
+  <div id="sheet-voice" class="sheet hidden" role="dialog" aria-label="Voice check">
+    <div class="sheet-panel">
+      <div class="sheet-head">
+        <h3>🔊 Voice check</h3>
+        <button class="sheet-close" data-close type="button" aria-label="Close">✕</button>
+      </div>
+      <div id="voice-status" class="voice-status"></div>
+      <div class="sheet-actions">
+        <button id="btn-test-urdu" class="btn btn-light" type="button">Test Urdu advice</button>
+        <button id="btn-test-english" class="btn btn-light" type="button">Test English advice</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <script src="/shared/rules.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

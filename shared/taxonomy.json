@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "note": "Hand-written scam taxonomy for Ruko. Add new cue phrases to strong/weak lists to extend without code changes.",
+  "uan_number_pattern": "^111[\\s-]?\\d{3}[\\s-]?\\d{3}$",
+  "tactics": {
+    "urgency": {
+      "label_en": "Urgency",
+      "label_ur": "جلدبازی",
+      "cues": [
+        "foran", "فوراً", "فورا", "fauri", "فوری", "jaldi", "جلدی", "jaldi karein", "جلدی کریں",
+        "turant", "aaj hi", "آج ہی", "last chance", "آخری موقع", "waqt kam", "وقت کم",
+        "der mat", "دیر مت", "right now", "immediately", "abhi ke abhi", "ابھی کے ابھی", "do minute"
+      ]
+    },
+    "fake_authority": {
+      "label_en": "Fake authority",
+      "label_ur": "جعلی اختیار",
+      "cues": [
+        "bank", "بینک", "pta", "پی ٹی اے", "fia", "ایف آئی اے", "police", "پولیس", "government",
+        "حکومت", "govt", "benazir", "بے نظیر", "bisp", "nadra", "نادرا", "state bank", "سٹیٹ بینک",
+        "official", "آفیشل", "manager", "مینیجر", "head office", "ہیڈ آفس", "jazzcash", "جاز کیش",
+        "easypaisa", "ایزی پیسہ", "helpline", "ہیلپ لائن", "department", "محکمہ", "security wing",
+        "cyber crime", "سائبر کرائم", "income support"
+      ]
+    },
+    "fear": {
+      "label_en": "Fear or threats",
+      "label_ur": "ڈر یا دھمکی",
+      "cues": [
+        "giraftar", "گرفتار", "arrest", "warrant", "وارنٹ", "block ho gaya", "بلاک ہو گیا",
+        "block ho jayega", "بلاک ہو جائے گا", "band ho jayega", "بند ہو جائے گا", "account band",
+        "اکاؤنٹ بند", "case darj", "کیس درج", "fir darj", "ایف آئی آر", "legal action",
+        "قانونی کارروائی", "jurmana", "جرمانہ", "qaid", "قید", "nuqsan", "نقصان", "police case",
+        "پولیس کیس", "freeze ho jayega", "فریز ہو جائے گا", "cancel ho jayegi", "کینسل ہو جائے گی",
+        "dhamki", "دھمکی", "threat", "pakra", "پکڑا", "saza", "سزا"
+      ]
+    },
+    "secrecy": {
+      "label_en": "Secrecy",
+      "label_ur": "راز داری",
+      "cues": [
+        "kisi ko mat batana", "کسی کو مت بتانا", "kisi ko mat batao", "کسی کو مت بتاؤ",
+        "kisi ko na batayein", "کسی کو نہ بتائیں", "kisi ko mat batayein",
+        "kisi ko batane ki zaroorat nahi", "کسی کو بتانے کی ضرورت نہیں", "mat batao", "مت بتاؤ",
+        "mat batana", "مت بتانا", "secret", "خفیہ", "gup rakhna", "گپ رکھنا", "phone mat rakho",
+        "فون مت رکھو", "call mat cut", "کال مت کاٹ", "darmiyan", "درمیان میں", "family ko mat",
+        "گھر والوں کو مت", "apne paas rakhein", "اپنے پاس رکھیں"
+      ]
+    },
+    "request_for_otp": {
+      "label_en": "Asks for OTP or PIN",
+      "label_ur": "او ٹی پی یا پن کا مطالبہ",
+      "cues": [
+        "otp", "او ٹی پی", "اوٹی پی", "pin code", "پن کوڈ", "pin", "پن", "cvv", "سی وی وی",
+        "verification code", "تصدیقی کوڈ", "code bata", "کوڈ بتا", "code share", "کوڈ شیئر",
+        "code de", "کوڈ دے", "password", "پاس ورڈ", "رمز", "last 4 digits", "last four digits",
+        "آخری چار ہندسے", "آخری 4 ہندسے", "card number", "کارڈ نمبر", "card ke aakhri",
+        "کارڈ کے آخری", "otp bata", "otp share", "otp de", "otp bhej", "otp confirm",
+        "او ٹی پی بتا", "او ٹی پی شیئر", "او ٹی پی بھیج", "او ٹی پی دے"
+      ]
+    },
+    "request_for_money": {
+      "label_en": "Asks for money",
+      "label_ur": "پیسے کا مطالبہ",
+      "cues": [
+        "paise", "پیسے", "paisey", "raqam", "رقم", "transfer", "ٹرانسفر", "bhej dein", "بھیج دیں",
+        "bhej do", "بھیج دو", "bhejo", "بھیجو", "bhej de", "بھیج دے", "jazzcash", "جاز کیش",
+        "easypaisa", "ایزی پیسہ", "fee", "فیس", "tax", "ٹیکس", "send money", "payment", "پیمنٹ",
+        "recharge", "ریچارج", "daal dein", "ڈال دیں", "jama kar", "جمع کر", "jama karni",
+        "جمع کرنی", "chalan", "چالان", "hawala", "حوالہ", "rupay", "روپے", "money", "پیسہ",
+        "paisa", "hazar", "ہزار", "das hazar"
+      ]
+    }
+  },
+  "scam_types": {
+    "fake_bank_wallet": {
+      "label_en": "Fake bank or wallet call",
+      "label_ur": "جعلی بینک یا والٹ کال",
+      "action_en": "Hang up. Call back on the number printed on your card or in the official app.",
+      "action_ur": "کال کاٹ دیں، کارڈ پر لکھے نمبر پر خود کال کریں",
+      "strong": [
+        "account block", "account blocked", "account band", "اکاؤنٹ بلاک", "اکاؤنٹ بند",
+        "کھاتہ بند", "otp bata", "otp share", "otp de", "otp bhej", "otp confirm", "او ٹی پی بتا",
+        "او ٹی پی شیئر", "او ٹی پی بھیج", "او ٹی پی دے", "pin code", "پن کوڈ", "pin bata",
+        "پن بتا", "card number", "کارڈ نمبر", "cvv", "سی وی وی", "card ke aakhri",
+        "کارڈ کے آخری", "account restore", "account verify", "اکاؤنٹ بحال"
+      ],
+      "weak": [
+        "account", "اکاؤنٹ", "khaata", "کھاتہ", "block", "بلاک", "freeze", "wallet", "والٹ",
+        "jazzcash", "جاز کیش", "easypaisa", "ایزی پیسہ", "transaction", "ٹرانزیکشن", "refund",
+        "رقم واپس", "debit card", "ڈیبٹ کارڈ", "credit card", "کریڈٹ کارڈ", "card", "کارڈ",
+        "otp", "او ٹی پی", "pin", "پن", "password", "پاس ورڈ"
+      ]
+    },
+    "fake_bisp_aid": {
+      "label_en": "Fake BISP or government aid call",
+      "label_ur": "جعلی بے نظیر یا سرکاری امداد کال",
+      "action_en": "Hang up. Verify aid only through the official BISP office or channel.",
+      "action_ur": "کال کاٹ دیں، امداد صرف سرکاری دفتر سے تصدیق کریں",
+      "strong": [
+        "benazir", "بے نظیر", "bisp", "احساس پروگرام", "ehsaas", "hukoomti madad", "حکومتی امداد",
+        "سرکاری امداد", "سرکاری اسکیم", "scholarship", "اسکالرشپ", "verification fee",
+        "تصدیقی فیس", "سروے فیس", "survey fee", "form fee", "فارم فیس", "registration fee",
+        "رجسٹریشن فیس", "qist", "قسط", "madad milegi", "امداد ملے گی", "رقم ملے گی"
+      ],
+      "weak": [
+        "cnic", "شناختی کارڈ", "shanakhti card", "nadra", "نادرا", "aid", "امداد", "govt",
+        "government", "حکومت", "scheme", "اسکیم", "survey", "سروے", "fee", "فیس", "form",
+        "فارم", "register", "رجسٹر"
+      ]
+    },
+    "fake_pta_fia_police": {
+      "label_en": "Fake PTA, FIA or police call",
+      "label_ur": "جعلی پی ٹی اے، ایف آئی اے یا پولیس کال",
+      "action_en": "Hang up. Official bodies do not demand money or codes by phone.",
+      "action_ur": "کال کاٹ دیں، سرکاری ادارے فون پر پیسے یا کوڈ نہیں مانگتے",
+      "strong": [
+        "sim band", "سم بند", "sim block", "سم بلاک", "giraftar", "گرفتار", "arrest", "warrant",
+        "وارنٹ", "case darj", "کیس درج", "fir darj", "ایف آئی آر", "pta", "پی ٹی اے", "fia",
+        "ایف آئی اے", "cyber crime", "سائبر کرائم", "police station", "تھانہ", "تھانے",
+        "legal action", "قانونی کارروائی", "sim registration", "سم رجسٹریشن",
+        "block kar diya jayega", "بلاک کر دیا جائے گا", "sim band kar", "سم بند کر"
+      ],
+      "weak": [
+        "police", "پولیس", "complaint", "شکایت", "notice", "نوٹس", "block", "بلاک",
+        "department", "محکمہ", "action", "کارروائی", "court", "عدالت", "verification", "تصدیق",
+        "sim", "cnic", "شناختی کارڈ"
+      ]
+    },
+    "relative_in_trouble": {
+      "label_en": "Relative in trouble call",
+      "label_ur": "رشتہ دار مصیبت میں کال",
+      "action_en": "Hang up and call your relative on their known number.",
+      "action_ur": "کال کاٹ کر رشتہ دار کو پرانے نمبر پر خود کال کریں",
+      "strong": [
+        "masle mein", "مشکل میں", "museebat mein", "مصیبت میں", "masibat mein", "مسئلے میں",
+        "paise bhej", "پیسے بھیج", "paise chahiye", "پیسے چاہیے", "فوری پیسے", "phone toot gaya",
+        "فون ٹوٹ گیا", "phone kho gaya", "فون گم", "naya number", "نیا نمبر", "is number se",
+        "اس نمبر سے", "emergency hai", "ایمرجنسی ہے", "urgent hai", "جلدی ضرورت",
+        "kisi ko mat batana", "کسی کو مت بتانا", "hospital le", "ہسپتال لے", "accident ho gaya",
+        "حادثہ ہو گیا", "ایکسیڈنٹ ہو گیا", "chacha", "چچا", "mamu", "ماموں", "khala", "خالہ",
+        "phuphi", "پھوپھی"
+      ],
+      "weak": [
+        "hospital", "ہسپتال", "accident", "حادثہ", "ایکسیڈنٹ", "police", "پولیس", "madad", "مدد",
+        "jaldi", "جلدی", "foran", "فوراً", "transfer", "ٹرانسفر", "family", "فیملی",
+        "emergency", "ایمرجنسی", "number", "نمبر"
+      ]
+    },
+    "prize_lottery": {
+      "label_en": "Prize or lottery call",
+      "label_ur": "انعام یا لاٹری کال",
+      "action_en": "Hang up. No real prize needs a fee or tax in advance.",
+      "action_ur": "کال کاٹ دیں، اصلی انعام پر پہلے فیس یا ٹیکس نہیں لگتا",
+      "strong": [
+        "lottery", "لاٹری", "lucky draw", "لکی ڈرا", "inaam", "انعام", "jeet gaye", "جیت گئے",
+        "jeet liya", "جیت لیں", "jeet li", "prize jeet", "انعامی رقم", "crore rupay",
+        "کروڑ روپے", "lakh rupay", "لاکھ روپے", "tax jama", "ٹیکس جمع", "processing fee",
+        "پروسیسنگ فیس", "release fee", "فنڈ جمع", "fund jama"
+      ],
+      "weak": [
+        "prize", "انعام", "lakh", "لاکھ", "crore", "کروڑ", "tax", "ٹیکس", "fee", "فیس",
+        "lucky", "draw", "ڈرا", "company", "کمپنی", "offer", "آفر", "won", "win", "jeet", "جیت"
+      ]
+    },
+    "spoofed_uan": {
+      "label_en": "Spoofed UAN helpline call",
+      "label_ur": "جعلی یو اے این ہیلپ لائن کال",
+      "action_en": "Treat as fake. PTA says UAN helplines never make outgoing calls.",
+      "action_ur": "جعلی سمجھیں، یو اے این ہیلپ لائن خود کال نہیں کرتی",
+      "strong": [],
+      "weak": []
+    }
+  }
+}

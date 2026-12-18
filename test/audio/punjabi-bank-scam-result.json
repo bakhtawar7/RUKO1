@@ -1,0 +1,117 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "ttsModel": "gemini-3.8-flash-tts",
+  "voice": "Kore",
+  "script": "السلام علیکم جی، کی تسی احمد صاحب گل کر رہے او؟\n\nجی، میں تُہاڈے بینک دے سیکیورٹی ڈیپارٹمنٹ توں گل کر ریا آں۔ تُہاڈے اکاؤنٹ وچ اک مشکوک ٹرانزیکشن دی کوشش ہوئی اے، ایس کرکے تُہاڈا اکاؤنٹ بلاک ہو سکدا اے۔\n\nتسی پریشان نہ ہوؤ، میں ہُن ای تُہاڈا اکاؤنٹ بحال کر سکدا آں۔\n\nتُہاڈے موبائل تے اک OTP کوڈ آوے گا، اوہ مینوں دَس دیو تاکہ اسی تُہاڈا اکاؤنٹ ویریفائی کر سکئیے۔\n\nجلدی کرو جی، جے اگلے دو منٹ وچ ویریفیکیشن نہ ہوئی تے تُہاڈا اکاؤنٹ مستقل طور تے بلاک ہو سکدا اے۔\n\nتُہانوں بینک جان دی لوڑ نئیں، میں فون تے ای سب کجھ کروا دیواں گا۔ بس OTP دَس دیو۔",
+  "chunks": [
+    {
+      "chunk": 1,
+      "ms": 4200,
+      "status": 200,
+      "data": {
+        "ok": true,
+        "source": "gemini-audio",
+        "result": {
+          "transcript_snippet": "Asalam-o-alaikum ji, kya aap Ahmad sahab se baat kar rahe hain? Ji, main aapke bank ke security department se baat kar raha hoon. Aapke account mein ek mashkook...",
+          "risk": "high",
+          "scam_type": "fake_bank_wallet",
+          "tactics": [
+            "fake_authority",
+            "urgency"
+          ],
+          "red_flags": [
+            "Calls claiming to be from a bank security department regarding a suspicious account issue",
+            "Uses incoming UAN helpline number which officially does not make outgoing calls"
+          ],
+          "advice_urdu": "فوری طور پر فون کاٹ دیں اور بینک کو کال نہ کریں۔",
+          "advice_english": "Disconnect the call immediately and do not call back.",
+          "alert_guardian": true,
+          "confidence": 0.95
+        }
+      }
+    },
+    {
+      "chunk": 2,
+      "ms": 2532,
+      "status": 200,
+      "data": {
+        "ok": true,
+        "source": "gemini-audio",
+        "result": {
+          "transcript_snippet": "Transaction ki koshish hui hai, account block ho sakta hai.",
+          "risk": "high",
+          "scam_type": "spoofed_uan",
+          "tactics": [
+            "urgency",
+            "fake_authority",
+            "fear"
+          ],
+          "red_flags": [
+            "Incoming call from a UAN helpline number",
+            "Threat of account block to create fear and urgency"
+          ],
+          "advice_urdu": "فون فورا کاٹ دیں، بینک کو خود کال کریں۔",
+          "advice_english": "Hang up immediately and call your bank yourself.",
+          "alert_guardian": true,
+          "confidence": 0.95
+        }
+      }
+    },
+    {
+      "chunk": 3,
+      "ms": 5684,
+      "status": 200,
+      "data": {
+        "ok": true,
+        "source": "gemini-audio",
+        "result": {
+          "transcript_snippet": "OTP code aavega, wo mainu daso taake aisi thoda account verify kar sakiye.",
+          "risk": "high",
+          "scam_type": "fake_bank_wallet",
+          "tactics": [
+            "urgency",
+            "fake_authority",
+            "fear",
+            "request_for_otp"
+          ],
+          "red_flags": [
+            "Call originates from a spoofed UAN helpline number",
+            "Caller threatens account block and demands OTP"
+          ],
+          "advice_urdu": "فون بند کر دیں اور او ٹی پی ہرگز مت بتائیں۔",
+          "advice_english": "Hang up the phone and never share the OTP.",
+          "alert_guardian": true,
+          "confidence": 0.99
+        }
+      }
+    },
+    {
+      "chunk": 4,
+      "ms": 5671,
+      "status": 200,
+      "data": {
+        "ok": true,
+        "source": "gemini-audio",
+        "result": {
+          "transcript_snippet": "Aapka account block ho sakta hai. Bank jaaney ki zaroorat nahi. Bas OTP bata dein.",
+          "risk": "high",
+          "scam_type": "fake_bank_wallet",
+          "tactics": [
+            "urgency",
+            "fake_authority",
+            "request_for_otp"
+          ],
+          "red_flags": [
+            "Caller asks for an OTP code",
+            "Threatens that account will be blocked",
+            "Matches a known scam pattern"
+          ],
+          "advice_urdu": "فوراً فون بند کریں، کسی کو او ٹی پی نہ دیں۔",
+          "advice_english": "Hang up immediately and do not share any OTP.",
+          "alert_guardian": true,
+          "confidence": 0.98
+        }
+      }
+    }
+  ]
+}

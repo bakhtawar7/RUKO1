@@ -1,0 +1,27 @@
+{
+  "note": "VERIFY BEFORE DEMO — prototype list, re-verify each number and URL before the demo (checked 2026-12-18).",
+  "verify_before_demo": true,
+  "helplines": [
+    {
+      "name": "State Bank of Pakistan — Banking fraud helpline",
+      "number": "(021) 111-727-273",
+      "tel": "021111727273",
+      "status": "VERIFY BEFORE DEMO",
+      "desc": "For bank, card or mobile-banking fraud. For your own bank, use the number printed on your card or in the official app first."
+    },
+    {
+      "name": "NCCIA — Cybercrime helpline (FIA)",
+      "number": "1799",
+      "tel": "1799",
+      "status": "VERIFY BEFORE DEMO",
+      "desc": "Report scam calls, spoofed numbers and cyber fraud. Portal: complaint.nccia.gov.pk"
+    },
+    {
+      "name": "PTA — Complaint helpline",
+      "number": "0800-55055",
+      "tel": "080055055",
+      "status": "VERIFY BEFORE DEMO",
+      "desc": "Report a scam number or SIM. Portal: complaint.pta.gov.pk"
+    }
+  ]
+}

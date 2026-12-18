@@ -1,0 +1,76 @@
+{
+  "note": "Scripted demo calls (simulated transcripts). Caller numbers are fictional demo samples except 111-727-273 which demonstrates a spoofed UAN helpline.",
+  "calls": [
+    {
+      "id": "bank",
+      "label": "Fake bank call",
+      "label_ur": "جعلی بینک کال",
+      "icon": "🏦",
+      "duration": "~40 sec",
+      "callerNumber": "111-727-273",
+      "callerTag": "Spoofed UAN — looks like a real helpline",
+      "chunks": [
+        { "at": 0, "text": "Assalam o alaikum, main aap ke bank se bol raha hoon. Kya main aap ke account ke baray mein baat kar sakta hoon?" },
+        { "at": 4, "text": "Sir aap ka account block ho gaya hai. Aap ko foran verify karna hoga warna account band ho jayega." },
+        { "at": 9, "text": "Aap ke mobile par ek OTP aya hoga. Woh OTP mujhe bata dein taake main account restore kar sakoon." },
+        { "at": 14, "text": "Jaldi karein sir, sirf do minute hain, warna account se transaction ho jayegi." },
+        { "at": 19, "text": "Aap ka CNIC number bhi confirm kar dein aur card ke aakhri 4 digits bata dein." },
+        { "at": 24, "text": "Yeh baat kisi ko mat batayein, bank ki internal security ka mamla hai." },
+        { "at": 29, "text": "Agar aap ne OTP share nahi kiya to aap ka pura paisa freeze ho jayega." },
+        { "at": 34, "text": "Main aap ki madad ke liye call kar raha hoon, bas OTP confirm kar dein." }
+      ]
+    },
+    {
+      "id": "bisp",
+      "label": "Fake BISP call",
+      "label_ur": "جعلی بے نظیر کال",
+      "icon": "🏛️",
+      "duration": "~34 sec",
+      "callerNumber": "0300-1234567",
+      "callerTag": "Demo sample number",
+      "chunks": [
+        { "at": 0, "text": "Assalam o alaikum, main Benazir Income Support Program se baat kar rahi hoon. Aap ka survey complete ho gaya hai." },
+        { "at": 4, "text": "Aap ko saatven qist mein pachhees hazar rupay milne hain. Aap is scheme mein register hain." },
+        { "at": 9, "text": "Lekin form process karne ke liye aik hazar paanch sau rupay ki verification fee jama karni hogi." },
+        { "at": 14, "text": "Aap Easypaisa ya JazzCash se yeh fee bhej dein, main aap ko account number de deti hoon." },
+        { "at": 19, "text": "Aur apna CNIC number bhi bata dein taake hum record match kar lein." },
+        { "at": 24, "text": "Aaj hi fee jama karein warna aap ki qist cancel ho jayegi aur agla survey chhe mahine baad hoga." },
+        { "at": 29, "text": "Yeh government ka official process hai, kisi ko batane ki zaroorat nahi." }
+      ]
+    },
+    {
+      "id": "relative",
+      "label": "Relative in trouble",
+      "label_ur": "رشتہ دار مصیبت میں",
+      "icon": "🆘",
+      "duration": "~30 sec",
+      "callerNumber": "0311-9876543",
+      "callerTag": "Demo sample number",
+      "chunks": [
+        { "at": 0, "text": "Hello beta, main aap ka chacha bol raha hoon. Yeh mera naya number hai." },
+        { "at": 4, "text": "Beta main bari museebat mein hoon, mujhe foran paise chahiye." },
+        { "at": 9, "text": "Mera phone toot gaya hai, is liye is number se call kar raha hoon." },
+        { "at": 14, "text": "Aap jaldi se paise bhej do, meri emergency hai. Kisi ko mat batana." },
+        { "at": 19, "text": "Main aap ko Easypaisa number de raha hoon, das hazar rupay bhej dein." },
+        { "at": 24, "text": "Beta jaldi karo, police case ho jayega, time kam hai." },
+        { "at": 29, "text": "Bus abhi transfer karo, main thori der mein phone mila leta hoon." }
+      ]
+    },
+    {
+      "id": "friend",
+      "label": "Normal friend call",
+      "label_ur": "عام دوست کی کال",
+      "icon": "🙂",
+      "duration": "~22 sec",
+      "callerNumber": "0321-5551234",
+      "callerTag": "Demo sample number — should stay green",
+      "chunks": [
+        { "at": 0, "text": "Kya haal hai yaar? Bohot din baad baat hui hai." },
+        { "at": 4, "text": "Kal shaam ko chai peene chalein? Naya cafe khola hai." },
+        { "at": 9, "text": "Assignment ka kya scene hai, submit kar diya tune?" },
+        { "at": 14, "text": "Main abhi free hoon, tu bata de kya plan hai." },
+        { "at": 19, "text": "Chalo theek hai, kal milte hain. Allah hafiz." }
+      ]
+    }
+  ]
+}
